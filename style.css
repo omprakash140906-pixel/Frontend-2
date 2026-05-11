@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #000;
+    color: #fff;
+}
+
+/* Section */
+.menu {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* Title */
+.menu h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Divider */
+.title-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Card */
+.card {
+    background: #111;
+    border-radius: 20px;
+    padding: 20px;
+    width: 220px;
+    height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    transition: 0.3s;
+}
+
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color:  orange;
+    box-shadow: 
+        inset 0 0 15px orange,
+        inset 0 0 35px rgba(255, 140, 0, 0.7),
+        inset 0 0 60px rgba(255, 140, 0, 0.4);
+}
+
+
+
+.card-img {
+    position: relative;
+    top:50px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-img img {
+    max-height: 120%;
+}
+
+/* Content */
+.card-content {
+    text-align: center;
+}
+
+.card-content h2 {
+    font-size: 18px;
+    margin: 10px 0 5px;
+}
+
+.card-content p {
+    font-size: 13px;
+    color: #bbb;
+    margin-bottom: 10px;
+}
+
+.card-content h3 {
+    color: orange;
+    font-size: 16px;
+}
+
+/* Badges */
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    border: 1px solid orange;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: orange;
+}
+
+.badge.new {
+    left: auto;
+    right: auto;
+}
+.special {
+    margin: 80px auto;
+    max-width: 1100px;
+    background: #121212;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    gap: 40px;
+}
+
+.special-img img {
+    width: 320px;
+    border-radius: 15px;
+}
+
+.special-text {
+    max-width: 500px;
+}
+
+.label {
+    color: orange;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.special-text h2 {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.sub {
+    color: #ddd;
+}
+
+.desc {
+    color: #888;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* BUTTON */
+button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: 1px solid orange;
+    background: transparent;
+    color: orange;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: orange;
+    color: black;
+}
+
+/* FOOTER */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 80px;
+    border-top: 1px solid #222;
+}
+
+.copy {
+    color: #888;
+}
+
+footer nav {
+    display: flex;
+    gap: 35px;
+}
+
+footer nav a {
+    text-decoration: none;
+    color: #aaa;
+}
+
+footer nav a:hover {
+    color: orange;
+}
+
+/* SOCIAL ICONS */
+.socials {
+    display: flex;
+    gap: 15px;
+}
+
+.socials i {
+    border: 1px solid orange;
+    padding: 10px;
+    border-radius: 50%;
+    color: orange;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.socials i:hover {
+    background: orange;
+    color: black;
+}
